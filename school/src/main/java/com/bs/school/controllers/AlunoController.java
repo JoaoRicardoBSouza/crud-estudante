@@ -10,7 +10,7 @@ import java.util.List;
 import java.util.Optional;
 
 @RestController
-@RequestMapping(path = "/estudantes")
+@RequestMapping(path ="/estudantes")
 public class AlunoController{
 
     @Autowired
@@ -27,7 +27,7 @@ public class AlunoController{
     }
 
     @GetMapping("/{id}")
-    public Optional<AlunoModel> buscarPorId(Long id){
+    public Optional<AlunoModel> buscarPorId(@PathVariable Long id){
         return alunoService.findId(id);
     }
 

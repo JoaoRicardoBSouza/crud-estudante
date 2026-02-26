@@ -14,14 +14,12 @@ public class AlunoModel {
     private String nome;
     private String email;
     @Column(name = "age")
-    private int idade;
+    private Integer idade;
 
-    public AlunoModel(Long id, String nome, String email, int idade) {
-        this.id = id;
-        this.nome = nome;
-        this.email = email;
-        this.idade = idade;
-    }
+
+
+    public AlunoModel(){}
+
 
     public Long getId() {
         return id;
@@ -47,11 +45,11 @@ public class AlunoModel {
         this.email = email;
     }
 
-    public int getIdade() {
+    public Integer getIdade() {
         return idade;
     }
 
-    public void setIdade(int idade) {
+    public void setIdade(Integer idade) {
         this.idade = idade;
     }
 }
